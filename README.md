@@ -295,4 +295,3 @@ is labeled `ADVISORY / SIMULATED` and says “association, not proven causation�
 ## 7. References
 
 - Rabaev, M., Pratama, H., & Chan, K. C. (2019). *Manufacturing Data Shared Facility – Discrete-Event Simulation* [Data set]. Mendeley Data, V2. https://doi.org/10.17632/3rw227zxt7.2. Licensed under CC BY 4.0. The raw data was not modified.
-- Chan, K. C., Rabaev, M., & Pratama, H. (2022). Generation of synthetic manufacturing datasets for machine learning using discrete-event simulation. *Production & Manufacturing Research*, 10(1), 337–353. https://doi.org/10.1080/21693277.2022.2086642
