@@ -1,4 +1,4 @@
-# QualityTwin-T8377Z
+# QualityTwin
 
 **A quality-aware digital twin for production lines.**
 Neurax Hackathon 3.0 · Domain 2: AI in Industry and Automation · Problem: *Visual Inspection & Defect Root-Cause Assistant*
@@ -289,9 +289,3 @@ is labeled `ADVISORY / SIMULATED` and says “association, not proven causation�
 - Localization is heatmap-based with no ground truth to score it against.
 - The defect↔process link and batch structure are simulated; root-cause results show that the method recovers planted effects, not real process causes.
 - All recommendations are advisory and simulated. The system has no connection to machines, cameras or PLCs.
-
----
-
-## 7. References
-
-- Rabaev, M., Pratama, H., & Chan, K. C. (2019). *Manufacturing Data Shared Facility – Discrete-Event Simulation* [Data set]. Mendeley Data, V2. https://doi.org/10.17632/3rw227zxt7.2. Licensed under CC BY 4.0. The raw data was not modified.
